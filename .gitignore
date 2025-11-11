@@ -1,0 +1,7 @@
+# 确保不会意外提交源码
+src/
+*.ts
+*.mts
+*.mjs
+node_modules/
+.DS_Store
